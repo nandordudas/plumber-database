@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **This repository is archived.** It now lives in the monorepo
+> [plumberphp/plumber](https://github.com/plumberphp/plumber) and is published as
+> [`plumberphp/database`](https://packagist.org/packages/plumberphp/database) (namespace `Plumber\\`).
+> Docs: [plumberphp.dev](https://plumberphp.dev). Upgrading: [plumberphp.dev/guide/packages](https://plumberphp.dev/guide/packages#upgrading-to-plumberphp).
+
 # plumber-database
 
 A thin PDO layer for PHP 8.5 where **expected outcomes are `Result` values** (a missing row, a constraint
